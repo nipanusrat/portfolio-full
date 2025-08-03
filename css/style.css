@@ -1,0 +1,308 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+#main{
+    background: #FFF8F3;
+}
+.content{
+    width: 1140px;
+    height: 60px;
+}
+.logomenu{
+    display: flex;
+    justify-content: space-between;  
+    align-items: center; 
+}
+a{
+    text-decoration: none;
+    color: #474747;
+
+}
+ul,ol{
+    list-style-type: none;
+}
+.menu ul{
+    display: flex;
+
+}
+.menu ul li{
+    padding: 10px 30px;
+}
+.menu ul li .btu{
+    background: orangered;
+    color:#fff;
+    padding: 10px 20px;
+}
+.logo{
+    padding:5px 20px;
+}
+
+
+
+#bennar{
+    padding-top: 315px;
+    padding-bottom: 185px;
+    background: url(../images/bannerBg\ \(1\).png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.container{
+    padding-left: 150px;
+}
+.bennartext a{
+    background: orangered;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin: 10px;
+    display: inline-block;
+}
+.bennartext a:hover{
+    background: #181818;
+    background: transparent;
+    border: 2px solid orange;
+    color: #181818;
+}
+
+.bennartext h4{
+    font-size: 30px;
+    font-weight: 600;
+
+
+}
+.bennartext h1{
+    font-size: 40px;
+    font-weight: 700;
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+}
+.bennartext p{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    width: 585px;
+    color: #757575;
+}
+
+
+
+
+#About{
+    padding: 130px;
+}
+.acontainer{
+    padding: 140px 155px;
+    background:#FFF8F3;
+    text-align: center;
+}
+
+
+.text h1{
+    padding-bottom: 15px;
+    font-size: 30px;
+    
+}
+.text p{
+    line-height: 30px;
+    font-size: 18px;
+    font-weight: 400;
+    color: #474747;
+    padding-bottom: 10px;
+}
+.atext{
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    
+}
+.atext h2{
+    font-size: 18px;
+    font-weight: 600;
+    
+}
+
+
+
+
+
+
+
+#what{
+    
+
+}
+.container{
+    padding-top: 20px;
+}
+.ido h3{
+    
+    font-size: 30px;
+    font-weight: 600;
+    padding-bottom: 20px;
+    text-align: center;
+    
+}
+.ido p{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    text-align: center;
+    padding: 0 110px;
+}
+.colamflex{
+    display: flex;
+    margin-top: 20px;
+    justify-content: space-between;
+
+}
+.colamitem{
+    width: 23%;
+    padding: 30px;
+    box-shadow:0px 6px 50px 0px rgba(0, 0, 0, 0.1) ;
+    box-sizing: border-box;
+}
+.colamitem h3{ 
+    font-size: 18px;
+    font-weight: 600;
+    color: #181818;
+    padding: 20px 0;
+    
+}
+.colamitem p{
+    font-size: 15px;
+    font-weight: 400;
+    color: #474747;
+    line-height: 28px;
+
+}
+
+
+
+#resume{
+    padding-top: 50px;
+}
+.resumtext{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+..resumtext h3{
+    font-size: 20px;
+    font-weight: 600;
+    color: #181818;
+    padding-bottom: 20px;
+}
+.resumflex{
+    display: flex;
+    justify-content: space-between;
+}
+
+.left{
+    width: 48%;
+}
+.left h3{
+    font-size: 18px;
+    font-weight: 600;
+    color: #181818;
+    padding-bottom: 10px;
+}
+
+.right h3{
+    font-size: 18px;
+    font-weight: 600;
+    color: #181818;
+    padding-bottom: 10px;
+}
+
+.right{
+    width: 48%;
+}
+.resumeitem{
+    border-bottom: 2px solid #757575;
+    padding-bottom: 10px;
+}
+
+.resumeitem h3{
+   font-size: 25px;
+    font-weight: 700;
+    color: #474747;
+    padding: 15px 0;  
+}
+.resumeitem h4{
+    font-size: 20px;
+    font-weight: 600;
+    color: #757575;
+    padding-bottom: 10px;
+}
+.resumeitem p{
+    font-size: 15px;
+    font-weight: 400;
+    color: #757575;
+    line-height: 28px;
+}
+
+.bb{
+    border-bottom: none !important;
+}
+.resumebtu{
+    text-align: center !important;
+    padding-top: 5px;
+}
+
+
+
+
+#foodpart{
+    padding: 100px 0;
+    background: #FFF8F3;
+    margin-top:50px;
+}
+
+.fooderflex{
+    display: flex;
+    justify-content: space-between;
+}
+
+.fooderleft{
+    width: 50%;
+
+
+}
+.fooderleft h3{
+    font-size: 25px;
+    font-weight: 600;
+    
+}
+.fooderleft p{
+    font-size: 13px;
+    font-weight: 300;
+    line-height: 28px;
+    color: #757575;
+}
+
+
+.fooderright{
+    width: 40%;
+}
+
+.myinput{
+    display: block;
+    padding: 20px 30px;
+    background: #fff;
+    margin: 20px 0;
+    width: 100%;
+    border: none;
+}
+.nipa{
+    background: orangered;
+    color: #fff;
+    padding: 10px 15px;
+}
+
+
+
+
